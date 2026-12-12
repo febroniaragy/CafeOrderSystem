@@ -1,4 +1,4 @@
-# Cafe Order System: Patterns at a Glance
+# Cafe Order System: Patterns 
 
 ## Factory Method
 Creates the selected drink without putting drink-class creation logic in the cashier screen.
